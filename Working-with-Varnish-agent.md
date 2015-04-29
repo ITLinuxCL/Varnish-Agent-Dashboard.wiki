@@ -4,13 +4,12 @@ Until this happens you can run both side by side by sym-linking from the origina
 
 Example
 
-`cd /usr/share/varnish-agent/html`
-
-`ln -s /var/www/html/Varnish-Agent-Dashboard/ status`
+    cd /usr/share/varnish-agent/html
+    ln -s /var/www/html/Varnish-Agent-Dashboard/ status
 
 start/stop Varnish agent with the init.d script
 
-` /etc/init.d/varnish-agent start`
+    /etc/init.d/varnish-agent restart
 
 then visit 
 
